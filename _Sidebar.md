@@ -1,2 +1,5 @@
 1. [Accueil](https://github.com/SebasteinConotte/AdminProjet/wiki/Accueil)
 2. [DNS](https://github.com/SebasteinConotte/AdminProjet/wiki/DNS)
+3. [Web](https://github.com/SebasteinConotte/AdminProjet/wiki/Web)
+4. [Mail](https://github.com/SebasteinConotte/AdminProjet/wiki/Mail)
+5. [VoIP](https://github.com/SebasteinConotte/AdminProjet/wiki/VoIP)
