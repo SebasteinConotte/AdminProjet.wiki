@@ -1,4 +1,4 @@
-1. [Accueil](https://github.com/SebasteinConotte/AdminProjet/wiki/Accueil)
+1. [Accueil](https://github.com/SebasteinConotte/AdminProjet/wiki/Home)
 2. [DNS](https://github.com/SebasteinConotte/AdminProjet/wiki/DNS)
 <br>2.1 [Installation](https://github.com/SebasteinConotte/AdminProjet/wiki/Installation-du-DNS)
 <br>2.2 [Configuration](https://github.com/SebasteinConotte/AdminProjet/wiki/Configuration-du-DNS)
