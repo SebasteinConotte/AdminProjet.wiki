@@ -1,0 +1,1 @@
+Troubleshoot du VoIP en cas de défaillance
