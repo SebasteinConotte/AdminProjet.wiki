@@ -1,1 +1,1 @@
-web
+Etant un serveur pour les clients, nous avons placé le service web dans la DMZ pour les mêmes raisons que le serveur DNS. A noter que nous utilisons du virtual host pour nos 3 sites web mais afin d’empêcher l’accès au portail intranet des employés, nous avons établis une access list pour autoriser la connexion seulement depuis l’interieur.
