@@ -1,1 +1,2 @@
-Installation du Web
+Nous sommes actuellement en train de configurer notre serveur mail et de lui faire passer toute une série de tests.<br>
+Mais comme pour les deux serveurs précédents, le serveur mail sera placé dans la DMZ puisqu’il est accessible depuis l’exterieur.
