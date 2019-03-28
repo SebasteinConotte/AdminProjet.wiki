@@ -1,1 +1,1 @@
-Configuration du Mail
+Nous avons très difficile à comprendre le fonctionnement de tous les programmes nécessaires à la mise en place du serveur mail. De plus, il nous est difficile de relier tous ces services et programmes ensembles. Par exemple relier postfix et Dovecot (IMAP et POP3). Pour l’instant, nous n’avons toujours pas trouvé la solution.
