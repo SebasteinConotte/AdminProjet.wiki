@@ -1,1 +1,1 @@
-Web
+Nous avions au début crée un container pour chaque site web. Donc nous avions 3 serveurs web différents mais nous avons très vite rencontré des problèmes. En effet, les 3 serveurs utilisaient le même port 80 et 443 pour le web, créant ainsi des surcharges du port. Afin d’éviter ce problème, nous avons décidé d’utiliser plus qu’un seul container donc un seul serveur web mais en virtual host pour héberger nos 3 sites web différents.
