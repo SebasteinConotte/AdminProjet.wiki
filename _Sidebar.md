@@ -3,7 +3,7 @@
 <br>2.1 [Installation](https://github.com/SebasteinConotte/AdminProjet/wiki/Installation-du-DNS)
 <br>2.2 [Configuration](https://github.com/SebasteinConotte/AdminProjet/wiki/Configuration-du-DNS)
 <br>2.3 [Maintenance](https://github.com/SebasteinConotte/AdminProjet/wiki/Maintenance-du-DNS)
-<br>2.4 [Fonctionnement](https://github.com/SebasteinConotte/AdminProjet/wiki/Installation-du-DNS)
+<br>2.4 [Fonctionnement](https://github.com/SebasteinConotte/AdminProjet/wiki/Fonctionnement-du-DNS)
 <br>2.5 [Troubleshooting](https://github.com/SebasteinConotte/AdminProjet/wiki/Troubleshoot-du-DNS-en-cas-de-défaillance)
 3. [Web](https://github.com/SebasteinConotte/AdminProjet/wiki/Web)
 <br>3.1 [Installation](https://github.com/SebasteinConotte/AdminProjet/wiki/Installation-du-Web)
