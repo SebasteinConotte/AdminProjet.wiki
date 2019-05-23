@@ -31,5 +31,8 @@ Les employés doivent pouvoir consulter leur courrier électronique et en envoye
 <img src="https://image.flaticon.com/icons/svg/291/291201.svg" width=20> L’entreprise doit être accessible depuis Internet, aﬁn que les clients puissent la contacter. La secrétaire doit pouvoir recevoir des appels de clients via l’adresse contact@w15.ephec-ti.be. Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement.
 
 # Schémas
-## Schémas Logique
-<img src = 
+## Schéma Logique
+<img src = "https://github.com/SebasteinConotte/AdminProjet/blob/master/Schema/Sysad_network.jpg"><br>
+
+## Schéma Physique
+<img src = "https://github.com/SebasteinConotte/AdminProjet/blob/master/Schema/phyx_Network.jpg">
