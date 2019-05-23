@@ -19,13 +19,17 @@ L'entreprise WoodyToys est une fabrique de jouets en bois artisanaux. L’entrep
 
 ### <b>Mission 2</b> <br>
 * Mise en place d'un service Mail<br>
+<img src="https://image.flaticon.com/icons/svg/291/291201.svg" width=20> Adresses employés : p.nom@w15.ephec-ti.be<br>
 L’entreprise fournit une adresse mail à chacun de ses employés. Sachant également qu’il existe une adresse mail pour joindre l’entreprise. Celle-ci est redirigée chez la secrétaire.
 Les employés doivent pouvoir consulter leur courrier électronique et en envoyer à l’aide d’un client mail classique (Outlook, …) depuis l’entreprise. Ils doivent également être en mesure d’utiliser leur mail en déplacement ou à domicile.<br>
-<img src="https://image.flaticon.com/icons/svg/291/291201.svg" width=20> Adresses employés : p.nom@w15.ephec-ti.be<br>
+
 
 
 
 ### <b>Mission 3</b> <br>
-Mise en place d’un serveur de gestion d’appels VOIP. 
-L’entreprise doit être accessible depuis Internet, aﬁn que des clients puissent la contacter. La secrétaire doit pouvoir recevoir des appels de clients via l’adresse contact@wtx.ephec-ti.be. Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement.
+* Mise en place d’un serveur de gestion d’appels VOIP. <br>
+<img src="https://image.flaticon.com/icons/svg/291/291201.svg" width=20> L’entreprise doit être accessible depuis Internet, aﬁn que les clients puissent la contacter. La secrétaire doit pouvoir recevoir des appels de clients via l’adresse contact@w15.ephec-ti.be. Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement.
 
+# Schémas
+## Schémas Logique
+<img src = 
